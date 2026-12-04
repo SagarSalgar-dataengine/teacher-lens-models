@@ -1,0 +1,21 @@
+# Code only. Lesson videos, board images, transcripts and runs show or describe minors: never commit them.
+data/
+runs/
+models/
+api/
+logs/
+work/
+*.mp4
+*.wav
+*.flac
+*.jpg
+*.png
+*.safetensors
+*.onnx
+*.pkl
+**/__pycache__/
+*.bak*
+*_pre_refactor.py
+.env
+*key*
+!lens/keys.py

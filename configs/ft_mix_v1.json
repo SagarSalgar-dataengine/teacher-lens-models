@@ -1,0 +1,73 @@
+{
+ "note": "v1: boards (ours, synthetic) + handwriting (ours synthetic, MIT Marathi) + printed lines and pages (Wikisource CC BY-SA, our synthetic docs). No research-only data, no test sets. + math boards (answers in LaTeX), added after the class-9 video showed boards are mostly maths.",
+ "sources": [
+  {
+   "name": "board",
+   "paths": [
+    "data/board/train"
+   ],
+   "kind": "block",
+   "weight": 0.3
+  },
+  {
+   "name": "board_math",
+   "paths": [
+    "data/board_math/train"
+   ],
+   "kind": "block",
+   "weight": 0.2
+  },
+  {
+   "name": "hand_deva",
+   "paths": [
+    "~/indic-doc-ocr/data/handsynth/train"
+   ],
+   "kind": "line",
+   "weight": 0.1,
+   "limit": 60000
+  },
+  {
+   "name": "hand_en",
+   "paths": [
+    "~/indic-doc-ocr/data/handsynth/train_en"
+   ],
+   "kind": "line",
+   "weight": 0.05,
+   "limit": 40000
+  },
+  {
+   "name": "marathi_hw",
+   "paths": [
+    "~/indic-doc-ocr/data/real/open/marathi_hw"
+   ],
+   "kind": "line",
+   "weight": 0.04
+  },
+  {
+   "name": "wikisource",
+   "paths": [
+    "~/indic-doc-ocr/data/wikisource_lines/hi",
+    "~/indic-doc-ocr/data/wikisource_lines/mr"
+   ],
+   "kind": "line",
+   "weight": 0.09
+  },
+  {
+   "name": "doc_lines",
+   "paths": [
+    "~/indic-doc-ocr/data/docs_crops/train_v3"
+   ],
+   "kind": "line",
+   "weight": 0.08,
+   "limit": 60000
+  },
+  {
+   "name": "pages",
+   "paths": [
+    "~/indic-doc-ocr/data/docs/train_v3"
+   ],
+   "kind": "block",
+   "weight": 0.14
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+# Teacher Lens alone, using ASR and OCR services that already run elsewhere (for example the hosted ones).
+#   ./prepare.sh && docker compose up -d --build        (from this folder; needs the NVIDIA container toolkit)
+# .env next to this file:
+#   ASR_URL=http://<asr host>:7865   OCR_URL=http://<ocr host>:7866   ASR_KEY=sk_asr_...   OCR_KEY=sk_ocr_...
+# The full stack (ASR + OCR + resume LLM + Teacher Lens on one host) is indic-doc-ocr/deploy/docker-compose.yml.
+name: teacher-lens
+
+services:
+  lens:
+    build: ..
+    image: teacher-lens:1.0
+    restart: unless-stopped
+    ports: ["127.0.0.1:7868:7868"]
+    environment:
+      ALLOW_FROM: ${ALLOW_FROM:-172.16.0.0/12}
+      PROXY_PREFIX: /lens
+      ASR_URL: ${ASR_URL:?the speech API, e.g. http://host.docker.internal:7865}
+      OCR_URL: ${OCR_URL:?the OCR API, e.g. http://host.docker.internal:7866}
+      ASR_KEY: ${ASR_KEY:?a speech API key allowed en,hi,mr}
+      OCR_KEY: ${OCR_KEY:?an OCR API key}
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    volumes: ["lens-api:/app/api"]
+    mem_limit: 16g
+    shm_size: 2g
+    deploy:
+      resources:
+        reservations:
+          devices: [{driver: nvidia, count: 1, capabilities: [gpu]}]
+
+volumes:
+  lens-api: {}

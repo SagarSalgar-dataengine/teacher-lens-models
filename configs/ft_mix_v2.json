@@ -1,0 +1,105 @@
+{
+ "note": "v2 = v1 + OCR-hint examples: the VLM sees our OCR's reading and learns to check and correct it. Hints only on images our OCR never trained on (fresh seeds, boards). Plain examples stay so it also reads without hints. + math boards.",
+ "sources": [
+  {
+   "name": "board",
+   "paths": [
+    "data/board/train"
+   ],
+   "kind": "block",
+   "weight": 0.12
+  },
+  {
+   "name": "board_math",
+   "paths": [
+    "data/board_math/train"
+   ],
+   "kind": "block",
+   "weight": 0.18
+  },
+  {
+   "name": "board_hint",
+   "paths": [
+    "data/hinted/board"
+   ],
+   "kind": "block",
+   "weight": 0.2
+  },
+  {
+   "name": "pages_hint",
+   "paths": [
+    "data/hinted/pages"
+   ],
+   "kind": "block",
+   "weight": 0.1
+  },
+  {
+   "name": "pages",
+   "paths": [
+    "~/indic-doc-ocr/data/docs/train_v3"
+   ],
+   "kind": "block",
+   "weight": 0.05
+  },
+  {
+   "name": "hand_hi_hint",
+   "paths": [
+    "data/hinted/hand_hi"
+   ],
+   "kind": "line",
+   "weight": 0.07
+  },
+  {
+   "name": "hand_en_hint",
+   "paths": [
+    "data/hinted/hand_en"
+   ],
+   "kind": "line",
+   "weight": 0.05
+  },
+  {
+   "name": "hand_deva",
+   "paths": [
+    "~/indic-doc-ocr/data/handsynth/train"
+   ],
+   "kind": "line",
+   "weight": 0.05,
+   "limit": 60000
+  },
+  {
+   "name": "hand_en",
+   "paths": [
+    "~/indic-doc-ocr/data/handsynth/train_en"
+   ],
+   "kind": "line",
+   "weight": 0.03,
+   "limit": 40000
+  },
+  {
+   "name": "marathi_hw",
+   "paths": [
+    "~/indic-doc-ocr/data/real/open/marathi_hw"
+   ],
+   "kind": "line",
+   "weight": 0.04
+  },
+  {
+   "name": "wikisource",
+   "paths": [
+    "~/indic-doc-ocr/data/wikisource_lines/hi",
+    "~/indic-doc-ocr/data/wikisource_lines/mr"
+   ],
+   "kind": "line",
+   "weight": 0.06
+  },
+  {
+   "name": "doc_lines",
+   "paths": [
+    "~/indic-doc-ocr/data/docs_crops/train_v3"
+   ],
+   "kind": "line",
+   "weight": 0.05,
+   "limit": 60000
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+# Only what the service needs goes into the image. Never add data/ or runs/: lesson videos and board images show minors.
+*
+!lens/
+!vlm/
+!docker/requirements.txt
+!models/ft_v3/
+**/__pycache__
+**/*.bak*

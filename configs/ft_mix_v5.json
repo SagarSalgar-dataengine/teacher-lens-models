@@ -1,0 +1,134 @@
+{
+ "note": "v5 (2026-12-01): v3 + boards laid out as teachers use them (vlm.boardlayout) incl. empty / date-only boards (allow_empty)",
+ "sources": [
+  {
+   "name": "board_text",
+   "paths": [
+    "data/boardlines_src/train_text",
+    "data/boardlines_src/train_text2"
+   ],
+   "kind": "block",
+   "weight": 0.1
+  },
+  {
+   "name": "board_math",
+   "paths": [
+    "data/boardlines_src/train_math",
+    "data/boardlines_src/train_math2"
+   ],
+   "kind": "block",
+   "weight": 0.14
+  },
+  {
+   "name": "board_content",
+   "paths": [
+    "data/boardlines_src/train_content",
+    "data/boardlines_src/train_content2"
+   ],
+   "kind": "block",
+   "weight": 0.14
+  },
+  {
+   "name": "board_hint",
+   "paths": [
+    "data/hinted/board_v3"
+   ],
+   "kind": "block",
+   "weight": 0.2
+  },
+  {
+   "name": "pages_hint",
+   "paths": [
+    "data/hinted/pages"
+   ],
+   "kind": "block",
+   "weight": 0.07
+  },
+  {
+   "name": "pages",
+   "paths": [
+    "~/indic-doc-ocr/data/docs/train_v3"
+   ],
+   "kind": "block",
+   "weight": 0.04
+  },
+  {
+   "name": "hand_hi_hint",
+   "paths": [
+    "data/hinted/hand_hi"
+   ],
+   "kind": "line",
+   "weight": 0.06
+  },
+  {
+   "name": "hand_en_hint",
+   "paths": [
+    "data/hinted/hand_en"
+   ],
+   "kind": "line",
+   "weight": 0.04
+  },
+  {
+   "name": "hand_deva",
+   "paths": [
+    "~/indic-doc-ocr/data/handsynth/train"
+   ],
+   "kind": "line",
+   "weight": 0.04,
+   "limit": 60000
+  },
+  {
+   "name": "hand_en",
+   "paths": [
+    "~/indic-doc-ocr/data/handsynth/train_en"
+   ],
+   "kind": "line",
+   "weight": 0.03,
+   "limit": 40000
+  },
+  {
+   "name": "marathi_hw",
+   "paths": [
+    "~/indic-doc-ocr/data/real/open/marathi_hw"
+   ],
+   "kind": "line",
+   "weight": 0.04
+  },
+  {
+   "name": "wikisource",
+   "paths": [
+    "~/indic-doc-ocr/data/wikisource_lines/hi",
+    "~/indic-doc-ocr/data/wikisource_lines/mr"
+   ],
+   "kind": "line",
+   "weight": 0.05
+  },
+  {
+   "name": "doc_lines",
+   "paths": [
+    "~/indic-doc-ocr/data/docs_crops/train_v3"
+   ],
+   "kind": "line",
+   "weight": 0.05,
+   "limit": 60000
+  },
+  {
+   "name": "board_layout",
+   "paths": [
+    "data/board/layout_train"
+   ],
+   "kind": "block",
+   "weight": 0.12,
+   "allow_empty": true
+  },
+  {
+   "name": "board_layout_hint",
+   "paths": [
+    "data/hinted/board_layout"
+   ],
+   "kind": "block",
+   "weight": 0.1,
+   "allow_empty": true
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "note": "v3 (2026-11-26): boards only from the corrected generator (occlusion on real chalk pixels; text, maths, real formulas; 50 handwriting fonts, test fonts unseen). Board hints from the best board OCR on fresh boards, 35% replaced by real failure types (other image / symbol soup / cut short / repeated lines) with the true answer, so a bad hint is not followed. Old data/board + data/board_math (pre-fix answers) dropped.",
+ "sources": [
+  {
+   "name": "board_text",
+   "paths": [
+    "data/boardlines_src/train_text",
+    "data/boardlines_src/train_text2"
+   ],
+   "kind": "block",
+   "weight": 0.1
+  },
+  {
+   "name": "board_math",
+   "paths": [
+    "data/boardlines_src/train_math",
+    "data/boardlines_src/train_math2"
+   ],
+   "kind": "block",
+   "weight": 0.14
+  },
+  {
+   "name": "board_content",
+   "paths": [
+    "data/boardlines_src/train_content",
+    "data/boardlines_src/train_content2"
+   ],
+   "kind": "block",
+   "weight": 0.14
+  },
+  {
+   "name": "board_hint",
+   "paths": [
+    "data/hinted/board_v4"
+   ],
+   "kind": "block",
+   "weight": 0.2
+  },
+  {
+   "name": "pages_hint",
+   "paths": [
+    "data/hinted/pages"
+   ],
+   "kind": "block",
+   "weight": 0.07
+  },
+  {
+   "name": "pages",
+   "paths": [
+    "~/indic-doc-ocr/data/docs/train_v3"
+   ],
+   "kind": "block",
+   "weight": 0.04
+  },
+  {
+   "name": "hand_hi_hint",
+   "paths": [
+    "data/hinted/hand_hi"
+   ],
+   "kind": "line",
+   "weight": 0.06
+  },
+  {
+   "name": "hand_en_hint",
+   "paths": [
+    "data/hinted/hand_en"
+   ],
+   "kind": "line",
+   "weight": 0.04
+  },
+  {
+   "name": "hand_deva",
+   "paths": [
+    "~/indic-doc-ocr/data/handsynth/train"
+   ],
+   "kind": "line",
+   "weight": 0.04,
+   "limit": 60000
+  },
+  {
+   "name": "hand_en",
+   "paths": [
+    "~/indic-doc-ocr/data/handsynth/train_en"
+   ],
+   "kind": "line",
+   "weight": 0.03,
+   "limit": 40000
+  },
+  {
+   "name": "marathi_hw",
+   "paths": [
+    "~/indic-doc-ocr/data/real/open/marathi_hw"
+   ],
+   "kind": "line",
+   "weight": 0.04
+  },
+  {
+   "name": "wikisource",
+   "paths": [
+    "~/indic-doc-ocr/data/wikisource_lines/hi",
+    "~/indic-doc-ocr/data/wikisource_lines/mr"
+   ],
+   "kind": "line",
+   "weight": 0.05
+  },
+  {
+   "name": "doc_lines",
+   "paths": [
+    "~/indic-doc-ocr/data/docs_crops/train_v3"
+   ],
+   "kind": "line",
+   "weight": 0.05,
+   "limit": 60000
+  }
+ ]
+}
